@@ -1,0 +1,15 @@
+# Versions below are the ones this project was built and tested against.
+fastapi==0.165.1
+uvicorn[standard]==0.55.0
+python-multipart==0.0.34        # file upload (TikTok Studio CSV import)
+sqlalchemy==2.1.10
+pydantic==2.14.4
+pydantic-settings==2.16.4
+pandas==3.1.2
+numpy==2.5.5
+openpyxl==3.1.5                 # read TikTok Studio .xlsx exports
+apscheduler==3.11.3             # the "once a day" loop
+httpx==0.29.0                   # official TikTok API calls
+apify-client==3.6.0             # optional: scraping (own account fallback, peers, niche hashtags)
+ollama==0.6.5                   # optional: local LLM
+tzdata==2026.6
